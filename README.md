@@ -1,23 +1,20 @@
-# 🧠 LLM-Powered RAG Career Intelligence System
+# 👋 Hi, I'm Yaseen Arsalaan
 
-An AI-powered career assistant that simulates real interview scenarios, analyzes resumes, and matches job descriptions using LLM-based reasoning.
+Founder & Lead Data Scientist at **YAXΞ Technologies**.
 
-## 🚀 Features
-- 💬 AI Interview Chat (answers like a recruiter)
-- 📊 Resume Analyzer (ATS score + improvements)
-- 🎯 Job Match System (match %, missing skills)
-- 🔥 HR Killer Answers (perfect interview responses)
+I build production-ready AI applications using Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Streamlit.
 
-## 🧠 Tech Stack
-- Python
-- Streamlit
-- OpenAI API (LLM)
+## 🚀 Featured Project
 
-## 💡 What This Project Shows
-- Practical use of LLMs in real-world applications
-- Prompt engineering for structured outputs
-- Building intelligent career tools beyond static resumes
+### YAXΞ Platform
 
-## ▶️ Run Locally
-pip install streamlit openai  
-streamlit run app.py
+YAXΞ is an AI-powered business platform designed to help businesses automate customer interactions and deliver intelligent services.
+
+Its flagship AI assistant, **HAYS**, uses RAG and LLMs to:
+
+- 💬 Answer customer questions
+- 🛍️ Guide customers through products and services
+- 📄 Retrieve business information from a knowledge base
+- 🤖 Provide intelligent conversational support
+
+🌐 **Live Platform:** [yaxe.app](https://yaxe.app)
