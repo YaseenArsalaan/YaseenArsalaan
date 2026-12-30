@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yaseen Arsalaan
 
-Founder & Lead Data Scientist at **YAXΞ Technologies**.
+Lead Data Scientist at **YAXΞ Technologies**.
 
 I build production-ready AI applications using Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Streamlit.
 
