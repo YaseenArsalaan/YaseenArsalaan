@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yaseen Arsalaan
 
-Lead Data Scientist at **YAXΞ Technologies**.
+  `Data Scientist based in Hyderabad, India, open to relocation. From Feb 2023 to Oct 2026 I worked as a Data Scientist at Yaxe Technologies, where I built Project HAYS LLM.`
 
 I build production-ready AI applications using Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Streamlit.
 
